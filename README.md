@@ -4,7 +4,23 @@
 I'm a Data Science & AI enthusiast currently pursuing a BCA from IGNOU, with a background in Data Science, Machine Learning, NLP, and Generative AI.
 I have completed a 6-month Data Science internship at Newton AI, where I worked on data preprocessing, exploratory data analysis, machine learning, NLP, and AI applications.
 I enjoy building practical AI solutions and continuously learning new technologies.
+## Skills
 
+**Programming:** Python, SQL
+
+**Data Analysis:** Pandas, NumPy
+
+**Machine Learning:** Scikit-learn, Supervised Learning, Classification, Regression
+
+**NLP:** Text Preprocessing, TF-IDF, Text Classification
+
+**Generative AI:** RAG, Prompt Engineering
+
+**Data Visualization:** Matplotlib, Power BI
+
+**Tools & Platforms:** Jupyter Notebook, Google Colab, VS Code, Streamlit
+
+**Database:** MySQL
 <!--
 **Eklavya-yadav/eklavya-yadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
