@@ -21,6 +21,13 @@ I enjoy building practical AI solutions and continuously learning new technologi
 **Tools & Platforms:** Jupyter Notebook, Google Colab, VS Code, Streamlit
 
 **Database:** MySQL
+## Featured Projects
+
+### ✈️ Airlines EDA
+Exploratory data analysis of airline passenger and flight data to identify customer behavior, delay patterns, loyalty trends, and premium customer insights.
+
+**Tech:** Python, Pandas, NumPy, Matplotlib
+
 <!--
 **Eklavya-yadav/eklavya-yadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
